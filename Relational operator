@@ -1,0 +1,14 @@
+import java.util.Scanner;
+ public class exercise {
+		public static void main(String[] args) {
+			try (Scanner sc = new Scanner(System.in)) {
+				int num = sc.nextInt();
+
+				int num1 = num % 10;       
+				int num2 = num / 10;       
+				int sum = num1 + num2;
+
+				System.out.println(sum);
+			}
+		}
+	}
